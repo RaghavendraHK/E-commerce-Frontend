@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ShopEase | E-commerce Frontend</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🛒 ShopEase</h1>
+        <div class="cart" onclick="toggleCart()">
+            Cart (<span id="cartCount">0</span>)
+        </div>
+    </header>
+
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-content">
+            <span class="close" onclick="toggleCart()">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cartItems"></div>
+        </div>
+    </div>
+
+    <main class="product-container">
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=300&fit=crop" alt="Wireless Headphones">
+            <h3>Wireless Headphones</h3>
+            <p>₹2,499</p>
+            <button onclick="addToCart('Wireless Headphones', 2499)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=300&fit=crop" alt="Smart Watch">
+            <h3>Smart Watch</h3>
+            <p>₹3,999</p>
+            <button onclick="addToCart('Smart Watch', 3999)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=300&h=300&fit=crop" alt="Bluetooth Speaker">
+            <h3>Bluetooth Speaker</h3>
+            <p>₹1,799</p>
+            <button onclick="addToCart('Bluetooth Speaker', 1799)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=300&fit=crop" alt="Laptop Backpack">
+            <h3>Laptop Backpack</h3>
+            <p>₹1,299</p>
+            <button onclick="addToCart('Laptop Backpack', 1299)">Add to Cart</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
